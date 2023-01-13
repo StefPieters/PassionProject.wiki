@@ -69,6 +69,8 @@ Other games inspiration
 <img width="856" alt="image" src="https://user-images.githubusercontent.com/91378709/212354616-8a077a32-48c9-4431-ab22-10f68a497cf3.png">
 
 ## Feedback Coach (12/01)
+Reduce deliverables -> make 1 character and work that out, start with a small amount of houses
+Revise planning to make it more feasible
 * Modular houses that slide together like a puzzle 
 * Cottage that turns gray when you look 
 * Doors that open and close when you click inside the cottage 
