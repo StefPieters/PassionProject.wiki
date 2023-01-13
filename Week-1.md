@@ -56,3 +56,8 @@ https://www.youtube.com/watch?v=DAAwy_l4jw4
 https://www.youtube.com/watch?v=aMRRNC1J6tU
 * Low poly Blender Character
 https://www.youtube.com/watch?v=sbCW0Cs7aI8
+
+Artist I looked up to
+
+* Guillaume Kurkdjian https://dribbble.com/guillaumekurkdjian
+* M Wildan Cahya Syarief https://dribbble.com/mwildancahya
