@@ -42,3 +42,17 @@ For kids 8 - 12 trying to find and explore work/jobs
 ### Sketches
 <img width="450" alt="image" src="https://user-images.githubusercontent.com/91378709/212351759-9e89efa0-3000-4202-801e-34d48183d258.png">
 
+## Tutorials
+
+These are some tutorials I followed with my concept in mind (making characters).
+
+* How to make anyone in 3D (stylized)
+https://www.youtube.com/watch?v=UrlfRvxKV_s
+* Process of stylized figure (2D to 3D)
+https://www.youtube.com/watch?v=AlPPYkZg9D4
+* Make characters in 3D faster
+https://www.youtube.com/watch?v=DAAwy_l4jw4
+* Making a fox in blender (process)
+https://www.youtube.com/watch?v=aMRRNC1J6tU
+* Low poly Blender Character
+https://www.youtube.com/watch?v=sbCW0Cs7aI8
