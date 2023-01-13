@@ -42,7 +42,7 @@ For kids 8 - 12 trying to find and explore work/jobs
 ### Sketches
 <img width="450" alt="image" src="https://user-images.githubusercontent.com/91378709/212351759-9e89efa0-3000-4202-801e-34d48183d258.png">
 
-## Tutorials
+## Tutorials & Inspiration
 
 These are some tutorials I followed with my concept in mind (making characters).
 
