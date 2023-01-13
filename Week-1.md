@@ -12,11 +12,11 @@ To find an idea I tried to write down some ideas that could fix my issue.
 
 1. JINC Mascotte - A mascotte that comes into play for social media of JINC
 
-(Campaign where there is a new mascotte introduced that wants to find volunteers, social media ads and promotion + campaign site which includes the mascotte)
+_(Campaign where there is a new mascotte introduced that wants to find volunteers, social media ads and promotion + campaign site which includes the mascotte)_
 
 2. JINC City - interactive 3D map on iPad that are used in activities with JINC
 
-(A bustling 3D city where you can click on certain sites or buildings to find interesting people and learn about their job. For example on a construction site you find an architect. Made for younger kids between the age of 8 to 12, so they can explore jobs to know what to study later)
+_(A bustling 3D city where you can click on certain sites or buildings to find interesting people and learn about their job. For example on a construction site you find an architect. Made for younger kids between the age of 8 to 12, so they can explore jobs to know what to study later)_
 
 3. JINC Quiz - a personality quiz and 3D game that helps kids discover potential career paths based on their interests and strengths, using a fun and engaging character guide.
 
@@ -24,8 +24,19 @@ To find an idea I tried to write down some ideas that could fix my issue.
 
 5. JINC The platform game
 
-a 3D platformer game where kids can play as a character exploring different job and career themed levels, like working on a farm, in a factory, in a retail store, learning about different tasks, requirements, and rewards of each profession while collecting coins, solving puzzle, and facing challenges.
+_(a 3D platformer game where kids can play as a character exploring different job and career themed levels, like working on a farm, in a factory, in a retail store, learning about different tasks, requirements, and rewards of each profession while collecting coins, solving puzzle, and facing challenges.)_
 
 
 ## Design Inspiration
 Inspiration for design styles that I could use to make my game.
+<img width="626" alt="image" src="https://user-images.githubusercontent.com/91378709/212351486-8e9b4726-d843-420d-859b-a98c9e161ff9.png">
+
+## Concept and sketches
+
+### Concept: An interactive 3D game where kids can explore different jobs and work environments, such as a construction site, a hospital, or a office building, and learn about the tasks and responsibilities associated with each role.
+
+### Target Audience: For kids 8 - 12 trying to find and explore work/jobs
+
+### Sketches
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/91378709/212351759-9e89efa0-3000-4202-801e-34d48183d258.png">
+
