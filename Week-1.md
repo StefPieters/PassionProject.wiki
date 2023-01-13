@@ -65,3 +65,19 @@ Artist I'm taking inspiration from
 Other games inspiration
 
 <img width="856" alt="image" src="https://user-images.githubusercontent.com/91378709/212354616-8a077a32-48c9-4431-ab22-10f68a497cf3.png">
+
+## Feedback Coach (12/01)
+* Modular houses that slide together like a puzzle 
+* Cottage that turns gray when you look 
+* Doors that open and close when you click inside the cottage 
+* Key that opens door animation
+* Clouds that close animation
+* Working out a 16x16 grid 
+* No cacophony of colors 
+* No men near the cottage 
+* Highlighting a profession with interactive play 
+* Highlighting a nonprofit organization 
+* Looking at flow in the classroom 
+* Learning more about JINC processes in the classroom 
+* First without characters (the elements, e.g. police, handcuffs, police car)
+* Translated with www.DeepL.com/Translator (free version)
