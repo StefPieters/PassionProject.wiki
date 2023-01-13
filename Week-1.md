@@ -57,7 +57,7 @@ https://www.youtube.com/watch?v=aMRRNC1J6tU
 * Low poly Blender Character
 https://www.youtube.com/watch?v=sbCW0Cs7aI8
 
-Artist I looked up to
+Artist I'm taking inspiration from
 
 * Guillaume Kurkdjian https://dribbble.com/guillaumekurkdjian
 * M Wildan Cahya Syarief https://dribbble.com/mwildancahya
