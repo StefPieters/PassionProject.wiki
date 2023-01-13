@@ -1,0 +1,21 @@
+Process of Passion Project
+
+#Client JINC (non-profit)
+
+##What?
+JINC Non-profit organisation that helps young people between the age of 8 to 16 with their career growth in the labor market and on their way to work
+
+##Their Activites?
+They do this in a variety of ways. For example, professionals can guide students on the job market during a Lightning internship or teach them how to increase their chances of finding a good internship or student job during a Job Application Training. An overview of all projects can be found here. JINC naturally ensures that every new trainer, coach or supervisor is well prepared for their task.
+
+##Problem?
+Some children have difficulty finding the right field of study later in life or what to do as job or work up to. They have a lot of activities now like for example lightning internships, solicitation trainings or people with jobs that come speak to schools. You have certain sites like onderwijskiezer, club studiechoice or watwat. But what is missing is something gamified and fun for children to explore and maybe choose their study or find their passion
+
+##Project Core Statement
+How can we make it so children are getting excited to start learning and working to achieve their dream job or goal with an equality of opportunities. How can we make them able to explore jobs or opportunities at home or when they are following certain activities?
+
+##Research Field
+3D design and character design + UI -> gamified experience
+
+##Deliverables
+Game map - StoryFlow - animations flow - UI game - inside house
