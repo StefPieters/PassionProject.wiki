@@ -24,3 +24,12 @@ How can we make it so children are getting excited to start learning and working
 * animations flow
 * UI game
 * inside house visuals
+
+# planning
+
+## first planning
+<img width="570" alt="image" src="https://user-images.githubusercontent.com/91378709/212349509-516759f0-94b8-447e-a789-4bd49982c90e.png">
+
+## second planning
+![image](https://user-images.githubusercontent.com/91378709/212349379-56a39432-dddb-4b21-8f62-ba31635da09b.png)
+
