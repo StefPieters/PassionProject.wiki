@@ -1,5 +1,31 @@
-## First pitch
-Presentation for peers that I had to make to pitch my first idea. The feedback that I got was that it was an okay research field to work on, bit too vague what i wanted to make, needed to be concrete and detailed and adress the needs of the non-profit.
+# Info
+Week 1 was mostly about trying to find a style, finding a better concept and sketching some of the things I wanted to make.
+
+## First pitch (+feedback)
+Presentation for peers that I had to make to pitch my first idea. The feedback that I got was that it was an okay research field to work on, bit too vague what I wanted to make, needed to be concrete and detailed and adress the needs of the non-profit.
 ***
 https://docs.google.com/presentation/d/1cTFADahs09ZbkaJDD_tWJCjh0f0gb5L90MYUul2loa4/edit?usp=sharing
 <img width="979" alt="image" src="https://user-images.githubusercontent.com/91378709/212350206-903e807d-3645-45c7-a937-a86ea5e7fe2d.png">
+
+## Brainstorming concepts
+To find an idea I tried to write down some ideas that could fix my issue.
+
+1. JINC Mascotte - A mascotte that comes into play for social media of JINC
+
+(Campaign where there is a new mascotte introduced that wants to find volunteers, social media ads and promotion + campaign site which includes the mascotte)
+
+2. JINC City - interactive 3D map on iPad that are used in activities with JINC
+
+(A bustling 3D city where you can click on certain sites or buildings to find interesting people and learn about their job. For example on a construction site you find an architect. Made for younger kids between the age of 8 to 12, so they can explore jobs to know what to study later)
+
+3. JINC Quiz - a personality quiz and 3D game that helps kids discover potential career paths based on their interests and strengths, using a fun and engaging character guide.
+
+4. JINC Solliciation Simulator - interactive simulator game where kids are able to learn how to apply to jobs and learn tips and tricks to later get jobs also used with Jinc activities
+
+5. JINC The platform game
+
+a 3D platformer game where kids can play as a character exploring different job and career themed levels, like working on a farm, in a factory, in a retail store, learning about different tasks, requirements, and rewards of each profession while collecting coins, solving puzzle, and facing challenges.
+
+
+## Design Inspiration
+Inspiration for design styles that I could use to make my game.
