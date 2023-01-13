@@ -80,4 +80,3 @@ Other games inspiration
 * Looking at flow in the classroom 
 * Learning more about JINC processes in the classroom 
 * First without characters (the elements, e.g. police, handcuffs, police car)
-* Translated with www.DeepL.com/Translator (free version)
