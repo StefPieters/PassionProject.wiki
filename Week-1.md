@@ -80,3 +80,12 @@ Other games inspiration
 * Looking at flow in the classroom 
 * Learning more about JINC processes in the classroom 
 * First without characters (the elements, e.g. police, handcuffs, police car)
+
+## Storyflow
+
+1. The player starts in a neighborhood, where they are presented with a map of the houses.
+2. They can click on each house to enter and explore the interior.
+3. Inside each house, the player will find a person who has a specific job. The player can interact with the person and ask them questions about their job. The person will give the player information and tasks related to their job.
+5. The player must complete the tasks in order to learn more about the job.
+6. Once the tasks are completed, the player will receive a badge or certificate, indicating they have learned about the specific job.
+7. The player can then exit the house and move on to the next one, where they can learn about a different job.
