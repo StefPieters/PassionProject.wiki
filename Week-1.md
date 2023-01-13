@@ -61,3 +61,7 @@ Artist I'm taking inspiration from
 
 * Guillaume Kurkdjian https://dribbble.com/guillaumekurkdjian
 * M Wildan Cahya Syarief https://dribbble.com/mwildancahya
+
+Other games inspiration
+
+<img width="856" alt="image" src="https://user-images.githubusercontent.com/91378709/212354616-8a077a32-48c9-4431-ab22-10f68a497cf3.png">
