@@ -13,3 +13,49 @@ Tutorials I followed in week 2 for modelling and making other nifty things.
 * How to rotate elements in blender - https://www.youtube.com/watch?v=lFnUtH4SjsE&t=152s
 * How to make wired fences in 3D - https://www.youtube.com/watch?v=YFGALMrkX7A
 * How to checker select something - https://www.youtube.com/watch?v=yCAWAOfFqDg
+
+## Blockout City map
+
+This is a fast iteration I made of the city map to see how it would look like all coming together with fast models.
+![image](https://user-images.githubusercontent.com/91378709/213314734-4c621bc5-9960-4d71-bf71-8c4e19e1bdcc.png)
+
+## Logo
+
+I first sketched out the logo variants the game could have and then made it in 3D
+![image](https://user-images.githubusercontent.com/91378709/213314919-2f119468-39aa-41a5-9b2a-7155804f90dc.png)
+![image](https://user-images.githubusercontent.com/91378709/213314938-6fc3a074-56a8-4d8c-93ac-1360c4756cff.png)
+![image](https://user-images.githubusercontent.com/91378709/213314946-b4820937-55fa-4de5-b9e6-1b427c83dd5e.png)
+
+## First house
+
+First house I made to get a bit back into modelling and to see if it would fit 
+
+![image](https://user-images.githubusercontent.com/91378709/213314813-f179d456-bf41-43f5-9416-19adf552bae2.png)
+
+
+## Bakery
+
+Bakery model I made for the citymap
+
+![image](https://user-images.githubusercontent.com/91378709/213315006-b8dc36c1-4f38-408b-8e75-d8bbfa941b8a.png)
+
+I also used the croissant model from here: https://sketchfab.com/3d-models/croissant-51600a9a53284b18a9b1623ca54d9a49
+
+
+## Police Station
+
+Police station model I made for the citymap (contains 2 squares)
+
+![image](https://user-images.githubusercontent.com/91378709/213315080-fe766038-1449-4018-a7e4-f86938fe456e.png)
+
+## Assets City
+
+Assets I made to use and fill the city to make it come more alive
+
+![image](https://user-images.githubusercontent.com/91378709/213315271-61dd5c25-6048-4e49-a7a3-85d6df0f873c.png)
+![image](https://user-images.githubusercontent.com/91378709/213315281-b6c6f588-6190-46be-a5d8-05f1509ab690.png)
+
+
+
+
+
