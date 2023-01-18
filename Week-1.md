@@ -93,3 +93,28 @@ Revise planning to make it more feasible
 5. The player must complete the tasks in order to learn more about the job.
 6. Once the tasks are completed, the player will receive a badge or certificate, indicating they have learned about the specific job.
 7. The player can then exit the house and move on to the next one, where they can learn about a different job.
+
+## Sketches Storyflow
+
+I also sketched out the storyflow to make it readable for myself and what I had to make this coming weeks.
+
+![image](https://user-images.githubusercontent.com/91378709/213311419-51024a3f-82ae-4ae5-b009-de96e1c47cd8.png)
+![image](https://user-images.githubusercontent.com/91378709/213311441-e0fadcba-58d3-4f13-990f-4e3d8022607d.png)
+
+These are more detailed sketches for the flow. I choose to work with the job carpenter "timmerman" because it has a lot of nifty tasks that can be done.
+
+![image](https://user-images.githubusercontent.com/91378709/213311395-1f9cef7a-368e-49a7-b981-e0636eeb96ba.png)
+![image](https://user-images.githubusercontent.com/91378709/213311525-abc1f46f-ae0d-4c8f-bac6-7cf32e21f5ca.png)
+![image](https://user-images.githubusercontent.com/91378709/213311549-c3bb2f58-cee6-44db-9e9f-90b0e830b998.png)
+![image](https://user-images.githubusercontent.com/91378709/213311573-cfae89b5-6b9e-4cd3-93dd-02a339f1bd06.png)
+
+Also the task you have to do: 
+* NAGELKLOPPEN
+* CIRKELZAAG SNIJDEN
+* FRAME MAKEN
+* HOUT SORTEREN
+* WAT DRAAGT EEN TIMMERMAN?
+
+Information about carpenters (for kids):
+https://spreekbeurten.info/timmeren.html
+
