@@ -118,3 +118,30 @@ Also the task you have to do:
 Information about carpenters (for kids):
 https://spreekbeurten.info/timmeren.html
 
+### Sketches buildings 
+(+ reference pictures/visuals)
+
+After I sketched out the flow I wanted to sketch out the different buildings to get a grasp on how I wanted the buildings to look like and what the layout of the city would be. I started with a first layout but later I settled on a more random city pattern layout.
+
+
+<img width="819" alt="image" src="https://user-images.githubusercontent.com/91378709/213312478-2ca7122a-89da-4442-9fc1-f92a3556abfb.png">
+<img width="821" alt="image" src="https://user-images.githubusercontent.com/91378709/213312530-14dce7ca-41c4-4b77-9454-fead48db518a.png">
+<img width="834" alt="image" src="https://user-images.githubusercontent.com/91378709/213312567-8539a11c-f88b-4513-bd85-a9506b4c4439.png">
+<img width="847" alt="image" src="https://user-images.githubusercontent.com/91378709/213312606-e07d05b1-59eb-4b95-ad57-176b68d27868.png">
+<img width="837" alt="image" src="https://user-images.githubusercontent.com/91378709/213312629-d3126f4c-b6c8-4831-87b4-f25245f4f629.png">
+<img width="830" alt="image" src="https://user-images.githubusercontent.com/91378709/213312672-f47a6048-a737-4245-9bb7-ae1c39742d59.png">
+<img width="842" alt="image" src="https://user-images.githubusercontent.com/91378709/213312700-eb1bce74-7c36-4f3a-ab41-5039345a31e9.png">
+<img width="852" alt="image" src="https://user-images.githubusercontent.com/91378709/213312727-589201f1-9eef-452d-abea-4c2ddf621a49.png">
+<img width="883" alt="image" src="https://user-images.githubusercontent.com/91378709/213312796-615f459a-6d8c-4a10-ae13-0cb1dd557a09.png">
+
+
+### Layout city
+
+Old layout
+
+![image](https://user-images.githubusercontent.com/91378709/213312206-3010b8ca-5145-4772-ae78-7678edb62fc7.png)
+
+New layout
+![image](https://user-images.githubusercontent.com/91378709/213312250-a58b488c-97c5-4db1-a212-0922a2defaa3.png)
+
+
