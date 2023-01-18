@@ -142,6 +142,17 @@ Old layout
 ![image](https://user-images.githubusercontent.com/91378709/213312206-3010b8ca-5145-4772-ae78-7678edb62fc7.png)
 
 New layout
+
 ![image](https://user-images.githubusercontent.com/91378709/213312250-a58b488c-97c5-4db1-a212-0922a2defaa3.png)
+
+### Tutorials (3D City)
+
+* Assets for 3D design city - https://www.youtube.com/watch?v=UFws4TM5u6o
+
+* Urban Low Poly Building Tutorial - https://www.youtube.com/watch?v=RJutTa9D5a4&t=16s
+
+* 3D design in Unity (low poly city) - https://www.youtube.com/watch?v=fCJ3JZNoU0M
+
+* Low Poly 3D Car Tutorial - https://www.youtube.com/watch?v=yiwp37tevhU
 
 
