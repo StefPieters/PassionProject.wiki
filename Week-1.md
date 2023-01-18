@@ -44,6 +44,13 @@ For kids 8 - 12 trying to find and explore work/jobs
 ### Sketches
 <img width="450" alt="image" src="https://user-images.githubusercontent.com/91378709/212351759-9e89efa0-3000-4202-801e-34d48183d258.png">
 
+
+### Color palette
+
+I looked for a fitting color palette and found the one from JINC (so i'm going to try to use their colors)
+
+<img width="262" alt="image" src="https://user-images.githubusercontent.com/91378709/213315459-33be19cb-2a03-44dc-a61a-357a58bbabbc.png">
+
 ## Tutorials & Inspiration
 
 These are some tutorials I followed with my concept in mind (making characters).
@@ -67,12 +74,6 @@ Artist I'm taking inspiration from
 Other games inspiration
 
 <img width="856" alt="image" src="https://user-images.githubusercontent.com/91378709/212354616-8a077a32-48c9-4431-ab22-10f68a497cf3.png">
-
-## Color palette
-
-I looked for a fitting color palette and found the one from JINC (so i'm going to try to use their colors)
-
-<img width="262" alt="image" src="https://user-images.githubusercontent.com/91378709/213315459-33be19cb-2a03-44dc-a61a-357a58bbabbc.png">
 
 ## Feedback Coach (12/01)
 Reduce deliverables -> make 1 character and work that out, start with a small amount of houses
