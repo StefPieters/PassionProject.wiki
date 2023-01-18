@@ -147,6 +147,8 @@ New layout
 
 ### Tutorials (3D City)
 
+Tutorials I watched before making my 3D city and starting to plan making the city
+
 * Assets for 3D design city - https://www.youtube.com/watch?v=UFws4TM5u6o
 
 * Urban Low Poly Building Tutorial - https://www.youtube.com/watch?v=RJutTa9D5a4&t=16s
