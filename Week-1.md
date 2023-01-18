@@ -157,4 +157,7 @@ Tutorials I watched before making my 3D city and starting to plan making the cit
 
 * Low Poly 3D Car Tutorial - https://www.youtube.com/watch?v=yiwp37tevhU
 
+* Low poly Roads - https://www.youtube.com/watch?v=sRbQfGl00HE /  https://www.youtube.com/watch?v=vKwHwPmIJDI
+
+
 
