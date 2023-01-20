@@ -128,7 +128,7 @@ https://spreekbeurten.info/timmeren.html
 ### Sketches buildings 
 (+ reference pictures/visuals)
 
-After I sketched out the flow I wanted to sketch out the different buildings to get a grasp on how I wanted the buildings to look like and what the layout of the city would be. I started with a first layout but later I settled on a more random city pattern layout.
+After I sketched out the flow I wanted to sketch out the different buildings to get a grasp on how I wanted the buildings to look like.
 
 
 <img width="819" alt="image" src="https://user-images.githubusercontent.com/91378709/213312478-2ca7122a-89da-4442-9fc1-f92a3556abfb.png">
@@ -143,6 +143,8 @@ After I sketched out the flow I wanted to sketch out the different buildings to 
 
 
 ### Layout city
+
+I started imagining what the layout would look like. I started with a first layout but later I settled on a more random city pattern layout because that suited more nicely after I drew it all.
 
 Old layout
 
