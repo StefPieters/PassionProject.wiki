@@ -25,11 +25,12 @@ Tutorials I followed in week 2 for modelling and making other nifty things.
 
 ## 3D Modelling
 
-I finally started with blender and started making the city map that I intended to make. Sadly I had to lose some buildings from my first city plan layout because it would've been too chaotic. But I made sure to keep a lot of these special buildings still in there.
+I finally started with blender and started making the city map that I intended to make. Sadly I had to lose some buildings from my first city plan layout because it would've been too chaotic. But I made sure to keep a lot of these special buildings still in there. I wanted to make the camera view isometric because it would fit the style of the low poly game and its also more suitable for kids so they can see the details of the buildings. It's also way less work to make some sides of the buildings making it easier for me to design and model multiple buildings.
 
 ### Blockout City map
 
 This is a fast iteration I made of the city map to see how it would look like all coming together with fast models.
+
 ![image](https://user-images.githubusercontent.com/91378709/213314734-4c621bc5-9960-4d71-bf71-8c4e19e1bdcc.png)
 
 ### Logo
