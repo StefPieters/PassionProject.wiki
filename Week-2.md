@@ -22,6 +22,7 @@ Tutorials I followed in week 2 for modelling and making other nifty things.
 * Curves with paths for animation elements to move on.
 * Choose a wise color palette that fits the needs of JINC (maybe use some accents of the JINC colors)
 * Maybe focus on making the other special buildings as detailed as possible while making the other normal non-interactable ones less detailed because it will cost you time
+* Change the logo to make it more 3D like. Now it feels a bit flat and mundane.
 
 ## 3D Modelling
 
