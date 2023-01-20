@@ -14,26 +14,30 @@ Tutorials I followed in week 2 for modelling and making other nifty things.
 * How to make wired fences in 3D - https://www.youtube.com/watch?v=YFGALMrkX7A
 * How to checker select something - https://www.youtube.com/watch?v=yCAWAOfFqDg
 
-## Blockout City map
+## 3D Modelling
+
+I finally started with blender and started making the city map that I intended to make. Sadly I had to lose some buildings from my first city plan layout because it would've been too chaotic. But I made sure to keep a lot of these special buildings still in there.
+
+### Blockout City map
 
 This is a fast iteration I made of the city map to see how it would look like all coming together with fast models.
 ![image](https://user-images.githubusercontent.com/91378709/213314734-4c621bc5-9960-4d71-bf71-8c4e19e1bdcc.png)
 
-## Logo
+### Logo
 
 I first sketched out the logo variants the game could have and then made it in 3D
 ![image](https://user-images.githubusercontent.com/91378709/213314919-2f119468-39aa-41a5-9b2a-7155804f90dc.png)
 ![image](https://user-images.githubusercontent.com/91378709/213314938-6fc3a074-56a8-4d8c-93ac-1360c4756cff.png)
 ![image](https://user-images.githubusercontent.com/91378709/213314946-b4820937-55fa-4de5-b9e6-1b427c83dd5e.png)
 
-## First house
+### First house
 
 First house I made to get a bit back into modelling and to see if it would fit 
 
 ![image](https://user-images.githubusercontent.com/91378709/213314813-f179d456-bf41-43f5-9416-19adf552bae2.png)
 
 
-## Bakery
+### Bakery
 
 Bakery model I made for the citymap
 
@@ -42,13 +46,13 @@ Bakery model I made for the citymap
 I also used the croissant model from here: https://sketchfab.com/3d-models/croissant-51600a9a53284b18a9b1623ca54d9a49
 
 
-## Police Station
+### Police Station
 
 Police station model I made for the citymap (contains 2 squares)
 
 ![image](https://user-images.githubusercontent.com/91378709/213315080-fe766038-1449-4018-a7e4-f86938fe456e.png)
 
-## Assets City
+### Assets City
 
 Assets I made to use and fill the city to make it come more alive
 
