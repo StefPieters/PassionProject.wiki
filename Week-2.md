@@ -14,6 +14,15 @@ Tutorials I followed in week 2 for modelling and making other nifty things.
 * How to make wired fences in 3D - https://www.youtube.com/watch?v=YFGALMrkX7A
 * How to checker select something - https://www.youtube.com/watch?v=yCAWAOfFqDg
 
+## Feedback Frédéric (19/01)
+
+* Add animations to car to make it feel more alive
+* Streets going out in the distance would be nice
+* Clip path to render bigger scale in viewport of the camera
+* Curves with paths for animation elements to move on.
+* Choose a wise color palette that fits the needs of JINC (maybe use some accents of the JINC colors)
+* Maybe focus on making the other special buildings as detailed as possible while making the other normal non-interactable ones less detailed because it will cost you time
+
 ## 3D Modelling
 
 I finally started with blender and started making the city map that I intended to make. Sadly I had to lose some buildings from my first city plan layout because it would've been too chaotic. But I made sure to keep a lot of these special buildings still in there.
