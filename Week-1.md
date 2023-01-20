@@ -103,7 +103,7 @@ Revise planning to make it more feasible
 
 ## Sketches Storyflow
 
-I also sketched out the storyflow to make it readable for myself and what I had to make this coming weeks.
+I also sketched out the storyflow to make it readable for myself and what I had to make this coming weeks. The flow of the game is focused on JINC activities where someone comes to help students apply for jobs and while the students are making their assignments for this. While some other students are working a bit faster or are in more need for what they want to apply I made this app and flow so these students could explore while the person of JINC is visiting.
 
 ![image](https://user-images.githubusercontent.com/91378709/213311419-51024a3f-82ae-4ae5-b009-de96e1c47cd8.png)
 ![image](https://user-images.githubusercontent.com/91378709/213311441-e0fadcba-58d3-4f13-990f-4e3d8022607d.png)
