@@ -14,7 +14,7 @@ Tutorials I followed in week 2 for modelling and making other nifty things.
 * How to make wired fences in 3D - https://www.youtube.com/watch?v=YFGALMrkX7A
 * How to checker select something - https://www.youtube.com/watch?v=yCAWAOfFqDg
 
-## Feedback Frédéric (19/01)
+## Feedback Coach (19/01)
 
 * Add animations to car to make it feel more alive
 * Streets going out in the distance would be nice
