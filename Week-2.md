@@ -27,6 +27,7 @@ Tutorials I followed in week 2 for modelling and making other nifty things.
 ## 3D Modelling
 
 I finally started with blender and started making the city map that I intended to make. Sadly I had to lose some buildings from my first city plan layout because it would've been too chaotic. But I made sure to keep a lot of these special buildings still in there. I wanted to make the camera view isometric because it would fit the style of the low poly game and its also more suitable for kids so they can see the details of the buildings. It's also way less work to make some sides of the buildings making it easier for me to design and model multiple buildings.
+I focused on the more recognisable jobs and buildings because I only have a limited time I wanted the most recognisable buildings that are linked to jobs to be portrayed in the city.
 
 ### Blockout City map
 
@@ -70,7 +71,30 @@ Assets I made to use and fill the city to make it come more alive
 ![image](https://user-images.githubusercontent.com/91378709/213315271-61dd5c25-6048-4e49-a7a3-85d6df0f873c.png)
 ![image](https://user-images.githubusercontent.com/91378709/213315281-b6c6f588-6190-46be-a5d8-05f1509ab690.png)
 
+### Construction Site
 
+Model of the construction site that the flow of the app wil go further on
+
+![image](https://user-images.githubusercontent.com/91378709/214805459-f926add0-5e33-4a6a-b144-35aad0a564d1.png)
+
+
+### Science Building
+
+A building for all science geeks with professors, engineers and much more, looking very futuristic
+
+![image](https://user-images.githubusercontent.com/91378709/214805570-cce45239-6f61-431e-b803-e3086b483ed5.png)
+
+### Hospital Building
+
+Modelling a building for nurses, doctors or anyone that wants to know more about healthcare and cures.
+
+![image](https://user-images.githubusercontent.com/91378709/214805637-fef9909e-7a5f-4d2e-aac9-75da22a2594a.png)
+
+### School
+
+Model of the school building, I changed it with a sign a bit later after I got some feedback that the building wasn't clear what it meant.
+
+![image](https://user-images.githubusercontent.com/91378709/214806076-b0c39df0-2032-4ddc-9361-b7ba4e9b4b3a.png)
 
 
 
