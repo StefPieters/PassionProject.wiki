@@ -4,6 +4,18 @@ Week 3 is mostly about making the UI, character design and some animation.
 
 ## Tutorials
 
+Tutorials I followed in week 3 for modelling and rendering.
+
+* Transparent render - https://www.youtube.com/watch?v=GhwUHKLz_5E&t=37s
+* Process video stylized character - https://www.youtube.com/watch?v=uzWOb-gvNKA
+* Interesting youtuber making 3D characters - https://www.youtube.com/@KeelanJon/videos
+* Hand rigging - https://www.youtube.com/watch?v=KpokgpH1VvE&t=962s
+* Ball simulation - https://www.youtube.com/watch?v=1BoDE9kTKAA
+* Rigging character - https://www.youtube.com/watch?v=1yHF1PcreIY
+* Making Character in Blender - https://www.youtube.com/watch?v=uzWOb-gvNKA
+* Glass material nodes - https://www.youtube.com/watch?v=lOjdUuQiECc
+* Render with dark background - https://www.youtube.com/watch?v=lQgAPm_fZRo
+
 ## Sketches extra 3D Models
 
 I had to have some more 3D models for my city so I sketched out the elements I needed for making the UI. I focused on the character (carpenter) and the one minigame (buzz saw).
