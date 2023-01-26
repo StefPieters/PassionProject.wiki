@@ -96,5 +96,39 @@ Model of the school building, I changed it with a sign a bit later after I got s
 
 ![image](https://user-images.githubusercontent.com/91378709/214806076-b0c39df0-2032-4ddc-9361-b7ba4e9b4b3a.png)
 
+### Business Building
+
+Model of a general building that could contain a lot of jobs, bit basic but would fill in that one big building the city needs. Could also be interpreted as an appartement building.
+
+![image](https://user-images.githubusercontent.com/91378709/214806342-8bed24fb-8043-4d52-9afb-46e3be5c8e44.png)
+
+This is the final image of everything I modelled (I also made some more general houses and added some more extra city assets).
+
+![image](https://user-images.githubusercontent.com/91378709/214806545-146f6e25-b08b-43d4-b96b-b2fe0165717e.png)
+
+
+## Lighting
+
+After I did all the modelling. I started looking for the lighting of the city. I just wanted to mimic the real life scenario and opted for taking the sun as light source.
+
+![image](https://user-images.githubusercontent.com/91378709/214806520-d6dad988-932e-48f7-8276-a574d7464c9e.png)
+
+## Colors
+
+After finding the right light source I went to look for coloring the city. I wanted it to be not that detailed and use minimal colors. For the nature I used green and brown and for the city I used basic colors yellow, blue and red and also orange (the color of Jinc).
+
+<img width="381" alt="image" src="https://user-images.githubusercontent.com/91378709/214806898-279ce153-d34a-44b6-b2c5-9206738c20b3.png">
+![image](https://user-images.githubusercontent.com/91378709/214806659-42fba697-3ba0-46c9-a006-ee65c698eb3f.png)
+
+
+## First Render of the City
+
+After I had the right colors and the right light source I started a first render. I saw some tiny mistakes like faces not lining up and got some feedback on some things that could be changed (trees floating, certain things not having a color) I fastly changed it after. I was pretty happy about my first render because it looked pretty good.
+
+![image](https://user-images.githubusercontent.com/91378709/214807099-b105ed78-97dc-41f6-9cd6-fe47f7d12c36.png)
+
+
+
+
 
 
