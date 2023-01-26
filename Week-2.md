@@ -13,6 +13,7 @@ Tutorials I followed in week 2 for modelling and making other nifty things.
 * How to rotate elements in blender - https://www.youtube.com/watch?v=lFnUtH4SjsE&t=152s
 * How to make wired fences in 3D - https://www.youtube.com/watch?v=YFGALMrkX7A
 * How to checker select something - https://www.youtube.com/watch?v=yCAWAOfFqDg
+* Quick curved pipe tutorial - https://www.youtube.com/watch?v=SKxP6RwHvIg
 
 ## Feedback Coach (19/01)
 
