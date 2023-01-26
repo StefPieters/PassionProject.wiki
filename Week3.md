@@ -10,3 +10,9 @@ I had to have some more 3D models for my city so I sketched out the elements I n
 ![image](https://user-images.githubusercontent.com/91378709/214807449-6b899edf-d2ad-457b-9bcb-304649118197.png)
 
 ## Making of UI
+
+After I had sketched out my next 3D models I started working out the UI of the interactive app. I did this based on the flow I already made in week 1. Using the orange color of Jinc and trying to integrate the 3D in the app. Focusing on a nice font ITC avant garde for buttons and titles and Helvetica for bodycopy.
+
+### Start screen of the application
+
+<img width="442" alt="image" src="https://user-images.githubusercontent.com/91378709/214807726-b13703e5-1097-44f2-91ab-343ff6c2e6df.png">
