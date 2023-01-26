@@ -2,6 +2,8 @@
 
 Week 3 is mostly about making the UI, character design and some animation.
 
+## Tutorials
+
 ## Sketches extra 3D Models
 
 I had to have some more 3D models for my city so I sketched out the elements I needed for making the UI. I focused on the character (carpenter) and the one minigame (buzz saw).
@@ -9,10 +11,89 @@ I had to have some more 3D models for my city so I sketched out the elements I n
 ![image](https://user-images.githubusercontent.com/91378709/214807437-026b8597-2644-499d-a3ef-1562f8431fcc.png)
 ![image](https://user-images.githubusercontent.com/91378709/214807449-6b899edf-d2ad-457b-9bcb-304649118197.png)
 
+## UI inspiration
+
+Inspiration for UI elements that also featured in city games and games with 3D models.
+<img width="920" alt="image" src="https://user-images.githubusercontent.com/91378709/214812004-bc0c64b4-820e-4440-91bd-06824b7777aa.png">
+
+
 ## Making of UI
 
 After I had sketched out my next 3D models I started working out the UI of the interactive app. I did this based on the flow I already made in week 1. Using the orange color of Jinc and trying to integrate the 3D in the app. Focusing on a nice font ITC avant garde for buttons and titles and Helvetica for bodycopy.
 
 ### Start screen of the application
 
+This is the first screen that you see when you open the game. With a button to make you start the game. Still need to work the logo a bit out and revise the background.
+
 <img width="442" alt="image" src="https://user-images.githubusercontent.com/91378709/214807726-b13703e5-1097-44f2-91ab-343ff6c2e6df.png">
+
+### Loading screen 
+
+Loading screen of the interactive game. With a small loading bar and the city should be building itself up like a puzzle (but this will be later when I start animating).
+
+<img width="438" alt="image" src="https://user-images.githubusercontent.com/91378709/214808100-28ab9bbf-8330-43a1-9696-141c27c92edb.png">
+
+### City map
+
+This is the main screen where you can scroll through the city. You can search for certain jobs or look for certain categories for job and if you click on favourites the buildings you favourited are highlighted. There are also option to zoom in and out or go back to the original state. After some feedback I got from fellow students I realised I also had to add a setting button because I missed that.
+
+<img width="441" alt="image" src="https://user-images.githubusercontent.com/91378709/214808413-f85536c3-2375-4387-b6b9-f858792099a6.png">
+
+### Information Building
+
+This is the view for if you click on a building. I had a bit of a struggle trying to find the right one when clicking on a building. Because the shape of the building was a bit weird and hard to work with. But how I fixed it now can work with all types of buildings. Also did a quick render of the construction building with a transparent background to use it.
+
+<img width="970" alt="image" src="https://user-images.githubusercontent.com/91378709/214809257-5713d643-51bd-4a27-99d1-00d0828a1a3f.png">
+![image](https://user-images.githubusercontent.com/91378709/214811845-ab6e9bb4-6dfd-4419-b23d-557c4b79e550.png)
+![image](https://user-images.githubusercontent.com/91378709/214811857-94ffe20c-4185-40a2-9fc0-c2676b1847f1.png)
+
+
+### Modelling and designing Door scene
+
+Based on the sketch I made of the construction Building I started modelling, coloring and shading it and also added the right points to make the door moves to later animate it.
+
+![image](https://user-images.githubusercontent.com/91378709/214809487-f5bbd9be-1766-406c-bc0d-811e55585847.png)
+![image](https://user-images.githubusercontent.com/91378709/214809505-2028b18b-962a-4009-8a28-a3608a75d8fd.png)
+![image](https://user-images.githubusercontent.com/91378709/214809516-d127aeaf-fba3-4b86-8a40-8a35268fa3e5.png)
+![image](https://user-images.githubusercontent.com/91378709/214809472-0467ab6c-54c9-42fe-a300-e67b5c510194.png)
+
+### UI for choosing jobs
+
+In this screen you can choose the job you want to know more about in the building itself. You have multiple options but I opted to work on the carpenter.
+
+<img width="819" alt="image" src="https://user-images.githubusercontent.com/91378709/214809916-282e7e8b-8663-41c2-b965-4197306cb035.png">
+
+
+### Modelling the Carpenter Job
+
+For making my detailed view of the carpenter I first needed to model it. I started following some tutorials for making character design and rigging hands and bodies. I made some more elements and do blockouts to make the UI. The character is colored and finished but I still need to work on the environment and the lighting of the scene aswell as the assets and tools of the carpenter. I also had an unfinished model that I didn't work on because I felt like it wasn't the right style.
+
+### Unfinished character design
+![image](https://user-images.githubusercontent.com/91378709/214811398-ccacef91-0f3a-4e39-b0f4-b36ebf6191e4.png)
+
+### Rigging Hand model
+To make it posable for the carpenter to move its hand and fingers.
+![image](https://user-images.githubusercontent.com/91378709/214811771-760fa073-9ca1-4fee-ad4c-c60d0aa76d8b.png)
+![image](https://user-images.githubusercontent.com/91378709/214811780-bc060076-5621-4901-b9c4-45b3edf6e6b2.png)
+
+
+### Finished model Carpenter 
+(+ colored in)
+![image](https://user-images.githubusercontent.com/91378709/214811453-7e099cc0-2886-48bc-a2cf-e962a1767242.png)
+![image](https://user-images.githubusercontent.com/91378709/214811476-aa25f208-6039-4343-b0ec-5a38a0502d1d.png)
+![image](https://user-images.githubusercontent.com/91378709/214811932-60d04f2c-68f6-4c4c-9a7d-e0c65313092c.png)
+
+
+### Fast blockout 
+
+the scene behind the carpenter (still looking for the right lighting and colors)
+![image](https://user-images.githubusercontent.com/91378709/214811565-93702843-9530-4617-8ca3-c52e76ad5cdb.png)
+![image](https://user-images.githubusercontent.com/91378709/214811571-4841d283-8159-4dfa-a0a8-655ab804d337.png)
+![image](https://user-images.githubusercontent.com/91378709/214811579-fb18aaba-e96f-433b-9e47-cae88b9ff897.png)
+
+
+
+<img width="960" alt="image" src="https://user-images.githubusercontent.com/91378709/214809771-ba657495-3c34-4427-b472-95b50cb7f56f.png">
+
+
+
