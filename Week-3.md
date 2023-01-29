@@ -28,6 +28,21 @@ I had to have some more 3D models for my city so I sketched out the elements I n
 Inspiration for UI elements that also featured in city games and games with 3D models.
 <img width="920" alt="image" src="https://user-images.githubusercontent.com/91378709/214812004-bc0c64b4-820e-4440-91bd-06824b7777aa.png">
 
+## Feedback Coach (27/01)
+
+* MOBILE GAMING UI INTERFACE LOOK
+* More design
+* Do more with UI
+* Less text
+* How do they style buttons
+* Blocks of text don't appeal
+* More sophistication in flat shapes and buttons
+* Make it look friendlier
+* Forest in beginning screen
+* Prepare rough line presentation (Monday)
+* Look for animations
+* Revise logo
+* Provide enough contrast
 
 ## Making of UI
 
@@ -111,21 +126,13 @@ the scene behind the carpenter (still looking for the right lighting and colors)
 
 <img width="725" alt="image" src="https://user-images.githubusercontent.com/91378709/215338768-37b2e025-69a7-43e8-b08f-8934f3949b88.png">
 
-## Feedback Coach (27/01)
+### Icons other people
 
-* MOBILE GAMING UI INTERFACE LOOK
-* More design
-* Do more with UI
-* Less text
-* How do they style buttons
-* Blocks of text don't appeal
-* More sophistication in flat shapes and buttons
-* Make it look friendlier
-* Forest in beginning screen
-* Prepare rough line presentation (Monday)
-* Look for animations
-* Revise logo
-* Provide enough contrast
+I made some more other icons for the UI for the metselaar, architect and machine operateur. I wanted this to also be 3D because it would be nicer with the UI making it more uniform.
+
+![image](https://user-images.githubusercontent.com/91378709/215339094-a296815d-be74-4fd5-a5ea-717e7228b35b.png)
+
+
 
 
 
