@@ -107,5 +107,25 @@ the scene behind the carpenter (still looking for the right lighting and colors)
 
 <img width="960" alt="image" src="https://user-images.githubusercontent.com/91378709/214809771-ba657495-3c34-4427-b472-95b50cb7f56f.png">
 
+### Changing Lighting
+
+<img width="725" alt="image" src="https://user-images.githubusercontent.com/91378709/215338768-37b2e025-69a7-43e8-b08f-8934f3949b88.png">
+
+### Feedback Coach (27/01)
+
+* MOBILE GAMING UI INTERFACE LOOK
+* More design
+* Do more with UI
+* Less text
+* How do they style buttons
+* Blocks of text don't appeal
+* More sophistication in flat shapes and buttons
+* Make it look friendlier
+* Forest in beginning screen
+* Prepare rough line presentation (Monday)
+* Look for animations
+* Revise logo
+* Provide enough contrast
+
 
 
