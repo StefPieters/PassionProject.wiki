@@ -195,7 +195,7 @@ I visited a kid Thomas (friend of my mom) age 11 that was going to highschool ne
 ## Final UI
 Before my UI was way too bland and flat after hearing it from the coaches and my fellow students I tried to change it to become more what the standard is for mobile/ipad game UI.
 
-The new UI design features rounded shapes, playful color schemes, and elements that add a touch of fun and friendliness. The 3D assets, which I created myself, bring a sense of depth and movement to the game, making it visually appealing and engaging and now the UI fits with this. The change in design has made a significant impact on the overall look and feel of the game making it appear more friendlier and suitable for kids. 
+The new UI design features rounded shapes, playful color schemes, and elements that add a touch of fun and friendliness. The 3D assets, which I created myself, bring a sense of depth and movement to the game, making it visually appealing and engaging and now the UI fits with this. The change in design has made a significant impact on the overall look and feel of the game making it appear more friendlier and suitable for kids. Some elements also got deleted and I removed a lot of text to make it less chaotic and inviting.
 
 Go through the flow of the carpenter:
 https://xd.adobe.com/view/02935010-2373-4eda-9063-d13df8a9303a-57c0/
