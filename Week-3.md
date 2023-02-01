@@ -27,7 +27,7 @@ I had to have some more 3D models for my city so I sketched out the elements I n
 Inspiration for UI elements that also featured in city games and games with 3D models.
 <img width="920" alt="image" src="https://user-images.githubusercontent.com/91378709/214812004-bc0c64b4-820e-4440-91bd-06824b7777aa.png">
 
-## Feedback Coach (27/01)
+## Feedback Coach (27/01 + 30/01)
 
 * MOBILE GAMING UI INTERFACE LOOK
 * More design
@@ -42,6 +42,9 @@ Inspiration for UI elements that also featured in city games and games with 3D m
 * Look for animations
 * Revise logo
 * Provide enough contrast
+* Make sure the presentation has enough process 
+* Start with showing off first then show the process
+* Don't forget to add the things you learned
 
 ## Making of UI
 
