@@ -33,6 +33,7 @@ How can we make a gamified 3D experience aimed at helping children aged 8 to 12 
 ![image](https://user-images.githubusercontent.com/91378709/212349379-56a39432-dddb-4b21-8f62-ba31635da09b.png)
 
 ## Final planning
+<img width="896" alt="image" src="https://user-images.githubusercontent.com/91378709/216163181-15f2ebd0-e18b-4867-9134-123ae5fb3326.png">
 
-I ended up changing the planning and just going with what felt right on the moment. I also scrapped making 3 characters because it would've not been feasible in the given time.
+I ended up changing the planning and just going with what felt right on the moment. I also scrapped making 3 characters because it would've not been feasible in the given time. I focused more on the city and the UI of the game and making some animations.
 
