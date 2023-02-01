@@ -144,6 +144,16 @@ For making the transition with the building information to going into the buildi
 <img width="746" alt="image" src="https://user-images.githubusercontent.com/91378709/216149632-2e842080-9d21-49a8-8c16-6137022f63b4.png">
 <img width="703" alt="image" src="https://user-images.githubusercontent.com/91378709/216149917-d03c26eb-b1e6-4193-b5e6-1d9eefd6c000.png">
 
+## Night Scene
+
+Because I also had a button to make the scene at night I also rendered a version of the city that was working in the night. With the streetlamps working and also the car lights that are on.
+
+![image](https://user-images.githubusercontent.com/91378709/216151876-0c4f6882-def4-4e40-b8b3-8e477b736b72.png)
+
+## Animations
+
+## Final UI
+
 
 
 
