@@ -181,6 +181,9 @@ This animation is made to show how a possible game could look like for the app. 
 https://user-images.githubusercontent.com/91378709/216153871-8fcbdb52-1ee1-448d-85b2-bb25e63cd2e5.mp4
 
 ## Final UI
+Before my UI was way too bland and flat after hearing it from the coaches and my fellow students I tried to change it to become more what the standard is for mobile/ipad game UI.
+
+The new UI design features rounded shapes, playful color schemes, and elements that add a touch of fun and friendliness. The 3D assets, which I created myself, bring a sense of depth and movement to the game, making it visually appealing and engaging and now the UI fits with this. The change in design has made a significant impact on the overall look and feel of the game making it appear more friendlier and suitable for kids. 
 
 ### Logo change
 
