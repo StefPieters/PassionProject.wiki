@@ -163,13 +163,13 @@ https://user-images.githubusercontent.com/91378709/216153393-dd7c6cf5-059d-42c4-
 
 ### Lively City animation
 
-Ofcourse the city also needs a loopable idle animation for the city so it doesn't feel to stale. I made smoke coming out of chimneys the construction site moving and also the cars moving.
+Ofcourse the city also needs a loopable idle animation for the city so it doesn't feel to stale. I made smoke coming out of chimneys the construction site moving and also the cars moving. I also used some loops and modifiers to make the cars bop up and down and the rest of it was just moving location and rotation axis.
 
 https://user-images.githubusercontent.com/91378709/216153558-8f11636b-5451-434f-b572-0e93ec81ee68.mp4
 
 ### Door animation
 
-To transition inside the building I needed some cool and refreshing so I opted to make the doors of the building open up to the next part of the UI flow.
+To transition inside the building I needed some cool and refreshing so I opted to make the doors of the building open up to the next part of the UI flow. I did this by moving the center point where the elements move on to make the doors and doorhandle rotate and move.
 
 https://user-images.githubusercontent.com/91378709/216153693-bfc999f8-ca13-4b3b-9afc-9933db13540d.mp4
 
@@ -192,6 +192,8 @@ After hearing from several people and my coach that the logo didn't really fit t
 <img width="406" alt="image" src="https://user-images.githubusercontent.com/91378709/216154280-4f765b0c-51dc-4fe7-a29e-c15328b0e7cf.png">
 
 ## Starting up app video
+
+To showcase how the app would start up I also made an animation using after effects and the blender animations to showcase this. There were some struggles trying to remember certain things in after effects but I found everything back in tutorials for masks, shapes and just a quick refreshment tutorial to complete the quick startup video.
 
 https://user-images.githubusercontent.com/91378709/216155361-10bee175-1df1-4413-af42-2f1528351dfb.mp4
 
