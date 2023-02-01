@@ -153,8 +153,21 @@ Because I also had a button to make the scene at night I also rendered a version
 
 ## Animations
 
+For making the 
+
+### City startup animation
+
+### Lively City animation
+
+### Door animation
+
+### Sawgame animation
+
+
 ## Final UI
 
+
+## Starting up app video
 
 
 
