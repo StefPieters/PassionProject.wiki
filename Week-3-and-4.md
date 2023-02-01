@@ -188,6 +188,10 @@ This animation is made to show how a possible game could look like for the app. 
 
 https://user-images.githubusercontent.com/91378709/216153871-8fcbdb52-1ee1-448d-85b2-bb25e63cd2e5.mp4
 
+## Testing with Age group
+
+I visited a kid Thomas (friend of my mom) age 11 that was going to highschool next year. He said that the design looked great, fun and inviting. He wished there was an option to add your own job or own house in the city. I wrote this down as extras that could come in the city. He found this way of finding a dream job way more fun than the uninviting list of questions he had to fill in on other sites. 
+
 ## Final UI
 Before my UI was way too bland and flat after hearing it from the coaches and my fellow students I tried to change it to become more what the standard is for mobile/ipad game UI.
 
