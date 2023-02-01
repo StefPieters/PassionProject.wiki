@@ -153,16 +153,32 @@ Because I also had a button to make the scene at night I also rendered a version
 
 ## Animations
 
-For making the 
+For the gamified app, I used 3D animation to bring life to the assets and make the app feel more immersive. The animation added an extra layer of excitement and interactivity to the app, making the user experience more engaging and enjoyable. From simple idle animations to more complex actions, the 3D animations helped bring the world of the app to life. Overall, incorporating animation into the design of the app greatly enhanced its overall look and feel, making it a more enjoyable and dynamic experience for users. It was also better to showcase how it would look like if the app really worked.
 
 ### City startup animation
 
+This is the animation of the city when you just started up the app with the loading screen. It had to be some sort of way modular so I opted to make it fall in place with eachother like a puzzle.
+
+https://user-images.githubusercontent.com/91378709/216153393-dd7c6cf5-059d-42c4-9878-d93fdaefebf3.mp4
+
 ### Lively City animation
+
+Ofcourse the city also needs a loopable idle animation for the city so it doesn't feel to stale. I made smoke coming out of chimneys the construction site moving and also the cars moving.
+
+https://user-images.githubusercontent.com/91378709/216153558-8f11636b-5451-434f-b572-0e93ec81ee68.mp4
 
 ### Door animation
 
+To transition inside the building I needed some cool and refreshing so I opted to make the doors of the building open up to the next part of the UI flow.
+
+https://user-images.githubusercontent.com/91378709/216153693-bfc999f8-ca13-4b3b-9afc-9933db13540d.mp4
+
+
 ### Sawgame animation
 
+This animation is made to show how a possible game could look like for the app. Clicking on the button and starting up the sawmachine to cut some piece of wood and learn how to use that equipment.
+
+https://user-images.githubusercontent.com/91378709/216153871-8fcbdb52-1ee1-448d-85b2-bb25e63cd2e5.mp4
 
 ## Final UI
 
