@@ -194,9 +194,16 @@ The new UI design features rounded shapes, playful color schemes, and elements t
 Go through the flow of the carpenter:
 https://xd.adobe.com/view/02935010-2373-4eda-9063-d13df8a9303a-57c0/
 
+### Starting up screen and city map (night and day)
 <img width="930" alt="image" src="https://user-images.githubusercontent.com/91378709/216158119-1efb0015-7de8-4952-83d4-121f5517076d.png">
+
+### More information on job and entering building
 <img width="930" alt="image" src="https://user-images.githubusercontent.com/91378709/216158180-0ddb052a-b833-4e00-a74d-e1c6823f2e42.png">
+
+### Carpenter menu
 <img width="907" alt="image" src="https://user-images.githubusercontent.com/91378709/216158229-9434e8bc-8397-40f9-922d-8a3be25b0f1d.png">
+
+### Sawgame and settings
 <img width="954" alt="image" src="https://user-images.githubusercontent.com/91378709/216158281-efdd2e92-7a58-4841-a457-61d4221fccde.png">
 
 
