@@ -15,15 +15,14 @@ Some children have difficulty finding the right field of study later in life or 
 ## Project Core Statement
 How can we make it so children are getting excited to start learning and working to achieve their dream job or goal with an equality of opportunities. How can we make them able to explore jobs or opportunities at home or when they are following certain activities?
 
+How can we make a gamified 3D experience aimed at helping children aged 8 to 12 explore and discover their dream job and to create an interactive, educational experience that encourages creativity and inspires self-discovery?
+
 ## Research Field
-3D design and character design + UI -> gamified experience
+3D design and character design + mobile/ipad game UI -> gamified experience
 
 ## Deliverables
-* Game map
-* StoryFlow
-* animations flow
-* UI game
-* inside house visuals
+* 3D Rendered Images/Animations for UI (characters/environment and assets)
+* Clickable UI Gamified Designed flow for one job (carpenter) on iPad
 
 # planning
 
@@ -32,4 +31,6 @@ How can we make it so children are getting excited to start learning and working
 
 ## second planning
 ![image](https://user-images.githubusercontent.com/91378709/212349379-56a39432-dddb-4b21-8f62-ba31635da09b.png)
+
+I ended up changing the planning and just going with what felt right on the moment. I also scrapped making 3 characters because it would've not been feasible in the given time.
 
