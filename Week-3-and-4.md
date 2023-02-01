@@ -28,6 +28,8 @@ I had to have some more 3D models for my city so I sketched out the elements I n
 Inspiration for UI elements that also featured in city games and games with 3D models.
 <img width="920" alt="image" src="https://user-images.githubusercontent.com/91378709/214812004-bc0c64b4-820e-4440-91bd-06824b7777aa.png">
 
+Pinterest for more mobile game UI: https://pin.it/2j2dXaP
+
 ## Feedback Coach (27/01 + 30/01)
 
 * MOBILE GAMING UI INTERFACE LOOK
