@@ -221,6 +221,13 @@ https://user-images.githubusercontent.com/91378709/216155361-10bee175-1df1-4413-
 
 <img width="1424" alt="image" src="https://user-images.githubusercontent.com/91378709/216157145-b09b2ff7-394c-4dc3-b144-ba2ada968f79.png">
 
+## End Jury Presentation
+
+In the end for the jury I made a presentation showing off the whole process and finalised design I made and what I learned from doing the project. I made this presentation in Figma because it could handle videos. I made it fit the style of my game. I also adressed everything I learned and what couldve been added in later stages.
+
+<img width="759" alt="image" src="https://user-images.githubusercontent.com/91378709/216161493-f71f8892-8fdc-49e0-a26e-0f1b3942169b.png">
+
+
 ## End of blog
 
 With this I want to thank you for reading through my blog process and hope you enjoyed learning how I made my design. It was very fun and entertaining to work on and hope maybe (later) my designed game could become a reality!
