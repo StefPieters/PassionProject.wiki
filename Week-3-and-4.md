@@ -161,7 +161,7 @@ Because I also had a button to make the scene at night I also rendered a version
 
 ## Animations
 
-For the gamified app, I used 3D animation to bring life to the assets and make the app feel more immersive. The animation added an extra layer of excitement and interactivity to the app, making the user experience more engaging and enjoyable. From simple idle animations to more complex actions, the 3D animations helped bring the world of the app to life. Overall, incorporating animation into the design of the app greatly enhanced its overall look and feel, making it a more enjoyable and dynamic experience for users. It was also better to showcase how it would look like if the app really worked.
+For the gamified app, I used 3D animation to bring life to the assets and make the app feel more immersive. The animation added an extra layer of excitement and interactivity to the app, making the user experience more engaging and enjoyable. From simple idle animations to more complex actions, the 3D animations helped bring the world of the app to life. Overall, incorporating animation into the design of the app greatly enhanced its overall look and feel, making it a more enjoyable and dynamic experience for users. It was also better to showcase how it would look like if the app really worked. (NOTE: the animations are in bit lower resolution because rendering took a very long time for each animation and I don't have the best PC to handle it)
 
 ### City startup animation
 
@@ -180,7 +180,6 @@ https://user-images.githubusercontent.com/91378709/216153558-8f11636b-5451-434f-
 To transition inside the building I needed some cool and refreshing so I opted to make the doors of the building open up to the next part of the UI flow. I did this by moving the center point where the elements move on to make the doors and doorhandle rotate and move.
 
 https://user-images.githubusercontent.com/91378709/216153693-bfc999f8-ca13-4b3b-9afc-9933db13540d.mp4
-
 
 ### Sawgame animation
 
