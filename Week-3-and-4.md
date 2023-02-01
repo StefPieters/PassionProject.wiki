@@ -236,7 +236,7 @@ In the end for the jury I made a presentation showing off the whole process and 
 
 ## End of blog
 
-I neatly collected all my files (blender, XD, AE, AI and photoshop) so it could be used for later stages. Also I made the city assets possible for people to also make their own city. (I then uploaded this to my school site)
+I neatly collected all my files (blender, XD, AE, AI and photoshop) so it could be used for later stages. Also I made the city assets possible for people to also make their own city. (I then uploaded this to my school site). The city map layout is ofcourse modular and can be expanded to make place for more multiple buildings and the files make it possible to do so.
 
 With this I want to thank you for reading through my blog process and hope you enjoyed learning how I made my design. It was very fun and entertaining to work on and hope maybe (later) my designed game could become a reality!
 
