@@ -185,6 +185,9 @@ Before my UI was way too bland and flat after hearing it from the coaches and my
 
 The new UI design features rounded shapes, playful color schemes, and elements that add a touch of fun and friendliness. The 3D assets, which I created myself, bring a sense of depth and movement to the game, making it visually appealing and engaging and now the UI fits with this. The change in design has made a significant impact on the overall look and feel of the game making it appear more friendlier and suitable for kids. 
 
+Go through the flow of the carpenter:
+https://xd.adobe.com/view/02935010-2373-4eda-9063-d13df8a9303a-57c0/
+
 ### Logo change
 
 After hearing from several people and my coach that the logo didn't really fit the gamified experience or the mobile game UI I went and looked  for some inspiration on mobile game UI to come to a logo that fitted the style of my game way better.
