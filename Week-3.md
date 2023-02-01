@@ -128,7 +128,6 @@ the scene behind the carpenter (still looking for the right lighting and colors)
 
 After changing the lighting that was a bit too harsh for some people that I asked to give feedback and making some more contrast with certain assets I felt like it looked great to use as an asset.
 
-<img width="725" alt="image" src="https://user-images.githubusercontent.com/91378709/215338768-37b2e025-69a7-43e8-b08f-8934f3949b88.png">
 <img width="962" alt="image" src="https://user-images.githubusercontent.com/91378709/216151419-c0a9c045-3b67-4eec-ab8c-590357cf870b.png">
 
 
