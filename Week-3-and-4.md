@@ -182,6 +182,11 @@ https://user-images.githubusercontent.com/91378709/216153871-8fcbdb52-1ee1-448d-
 
 ## Final UI
 
+### Logo change
+
+After hearing from several people and my coach that the logo didn't really fit the gamified experience or the mobile game UI I went and looked  for some inspiration on mobile game UI to come to a logo that fitted the style of my game way better.
+
+<img width="406" alt="image" src="https://user-images.githubusercontent.com/91378709/216154280-4f765b0c-51dc-4fe7-a29e-c15328b0e7cf.png">
 
 ## Starting up app video
 
