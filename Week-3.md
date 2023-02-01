@@ -124,13 +124,17 @@ the scene behind the carpenter (still looking for the right lighting and colors)
 
 <img width="960" alt="image" src="https://user-images.githubusercontent.com/91378709/214809771-ba657495-3c34-4427-b472-95b50cb7f56f.png">
 
-### Changing Lighting
+### Changing Lighting & Finalising
+
+After changing the lighting that was a bit too harsh for some people that I asked to give feedback and making some more contrast with certain assets I felt like it looked great to use as an asset.
 
 <img width="725" alt="image" src="https://user-images.githubusercontent.com/91378709/215338768-37b2e025-69a7-43e8-b08f-8934f3949b88.png">
+<img width="962" alt="image" src="https://user-images.githubusercontent.com/91378709/216151419-c0a9c045-3b67-4eec-ab8c-590357cf870b.png">
+
 
 ## Icons other people
 
-I made some more other icons for the UI for the metselaar, architect and machine operateur. I wanted this to also be 3D because it would be nicer with the UI making it more uniform.
+I made some more other icons for the UI for the metselaar, architect and machine operateur. I wanted this to also be 3D because it would be nicer with the UI making it more uniform. Then I could use these pictures to use in the little circles for the flow of these jobs.
 
 ![image](https://user-images.githubusercontent.com/91378709/215339094-a296815d-be74-4fd5-a5ea-717e7228b35b.png)
 
