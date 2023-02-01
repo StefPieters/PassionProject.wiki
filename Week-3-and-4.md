@@ -208,6 +208,10 @@ https://user-images.githubusercontent.com/91378709/216155361-10bee175-1df1-4413-
 
 <img width="1424" alt="image" src="https://user-images.githubusercontent.com/91378709/216157145-b09b2ff7-394c-4dc3-b144-ba2ada968f79.png">
 
+## End of blog
+
+With this I want to thank you for reading through my blog process and hope you enjoyed learning how I made my design. It was very fun and entertaining to work on and hope maybe (later) my designed game could become a reality!
+
 
 
 
