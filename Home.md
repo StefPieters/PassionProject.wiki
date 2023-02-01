@@ -32,5 +32,7 @@ How can we make a gamified 3D experience aimed at helping children aged 8 to 12 
 ## second planning
 ![image](https://user-images.githubusercontent.com/91378709/212349379-56a39432-dddb-4b21-8f62-ba31635da09b.png)
 
+## Final planning
+
 I ended up changing the planning and just going with what felt right on the moment. I also scrapped making 3 characters because it would've not been feasible in the given time.
 
