@@ -132,6 +132,10 @@ I made some more other icons for the UI for the metselaar, architect and machine
 
 ![image](https://user-images.githubusercontent.com/91378709/215339094-a296815d-be74-4fd5-a5ea-717e7228b35b.png)
 
+### 3D Door
+
+For making the transition with the building information to going into the building I needed an animation. I wanted to add an animation of a specific door opening that is linked to the building or the jobs. Because I went for a construction site feeling I also sketched a door and looked up some references to make an actual 3D to make the transition.
+
 
 
 
