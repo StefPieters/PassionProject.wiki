@@ -91,7 +91,7 @@ In this screen you can choose the job you want to know more about in the buildin
 <img width="819" alt="image" src="https://user-images.githubusercontent.com/91378709/214809916-282e7e8b-8663-41c2-b965-4197306cb035.png">
 
 
-### Modelling the Carpenter Job
+## Modelling the Carpenter Job
 
 For making my detailed view of the carpenter I first needed to model it. I started following some tutorials for making character design and rigging hands and bodies. I made some more elements and do blockouts to make the UI. The character is colored and finished but I still need to work on the environment and the lighting of the scene aswell as the assets and tools of the carpenter. I also had an unfinished model that I didn't work on because I felt like it wasn't the right style.
 
@@ -126,15 +126,19 @@ the scene behind the carpenter (still looking for the right lighting and colors)
 
 <img width="725" alt="image" src="https://user-images.githubusercontent.com/91378709/215338768-37b2e025-69a7-43e8-b08f-8934f3949b88.png">
 
-### Icons other people
+## Icons other people
 
 I made some more other icons for the UI for the metselaar, architect and machine operateur. I wanted this to also be 3D because it would be nicer with the UI making it more uniform.
 
 ![image](https://user-images.githubusercontent.com/91378709/215339094-a296815d-be74-4fd5-a5ea-717e7228b35b.png)
 
-### 3D Door
+## 3D Door
 
 For making the transition with the building information to going into the building I needed an animation. I wanted to add an animation of a specific door opening that is linked to the building or the jobs. Because I went for a construction site feeling I also sketched a door and looked up some references to make an actual 3D to make the transition.
+
+<img width="746" alt="image" src="https://user-images.githubusercontent.com/91378709/216149632-2e842080-9d21-49a8-8c16-6137022f63b4.png">
+<img width="703" alt="image" src="https://user-images.githubusercontent.com/91378709/216149917-d03c26eb-b1e6-4193-b5e6-1d9eefd6c000.png">
+
 
 
 
