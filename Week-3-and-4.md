@@ -195,9 +195,11 @@ After hearing from several people and my coach that the logo didn't really fit t
 
 To showcase how the app would start up I also made an animation using after effects and the blender animations to showcase this. There were some struggles trying to remember certain things in after effects but I found everything back in tutorials for masks, shapes and just a quick refreshment tutorial to complete the quick startup video.
 
+https://user-images.githubusercontent.com/91378709/216155361-10bee175-1df1-4413-af42-2f1528351dfb.mp4
+
 <img width="1424" alt="image" src="https://user-images.githubusercontent.com/91378709/216157145-b09b2ff7-394c-4dc3-b144-ba2ada968f79.png">
 
-https://user-images.githubusercontent.com/91378709/216155361-10bee175-1df1-4413-af42-2f1528351dfb.mp4
+
 
 
 
