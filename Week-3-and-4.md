@@ -193,6 +193,8 @@ After hearing from several people and my coach that the logo didn't really fit t
 
 ## Starting up app video
 
+https://user-images.githubusercontent.com/91378709/216155361-10bee175-1df1-4413-af42-2f1528351dfb.mp4
+
 
 
 
