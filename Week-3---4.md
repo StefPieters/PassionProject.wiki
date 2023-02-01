@@ -1,6 +1,7 @@
 # Info
 
 Week 3 is mostly about making the UI, character design and some animation.
+Week 4 was finalising UI and assets, making animations and making the presentation.
 
 ## Tutorials
 
