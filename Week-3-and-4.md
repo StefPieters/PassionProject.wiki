@@ -51,6 +51,10 @@ Inspiration for UI elements that also featured in city games and games with 3D m
 
 After I had sketched out my next 3D models I started working out the UI of the interactive app. I did this based on the flow I already made in week 1. Using the orange color of Jinc and trying to integrate the 3D in the app. Focusing on a nice font ITC avant garde for buttons and titles and Helvetica for bodycopy.
 
+### Font choice
+
+For choosing the font I landed on a nice font called ITC avant garde Gothic LT (bold). I used this primarily for titles and subtitles. It fitted the UI pretty good to my taste and after asking some positive feedback on it (because it was very readable and fitted the style) I went with this font. For the bodycopy I firstly used Helvetica (regular) but in the end this didn't really fit the style of my game so I went to some fontpairing websites and found a nice font that could pair with my headfont and that was the Damascus font (medium) for my bodycopy.
+
 ### Start screen of the application
 
 This is the first screen that you see when you open the game. With a button to make you start the game. Still need to work the logo a bit out and revise the background.
