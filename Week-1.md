@@ -1,5 +1,5 @@
 # Info
-Week 1 was mostly about trying to find a style, finding a better concept and sketching some of the things I wanted to make.
+Week 1 was mostly about trying to find a style, finding a better concept and sketching some of the things I wanted to make
 
 ## First pitch (+feedback)
 Presentation for peers that I had to make to pitch my first idea. The feedback that I got was that it was an okay research field to work on, bit too vague what I wanted to make, needed to be concrete and detailed and adress the needs of the non-profit.
