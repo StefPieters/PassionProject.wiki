@@ -122,7 +122,7 @@ After finding the right light source I went to look for coloring the city. I wan
 
 ## First Render of the City
 
-After I had the right colors and the right light source I started a first render. I saw some tiny mistakes like faces not lining up and got some feedback on some things that could be changed (trees floating, certain things not having a color) I fastly changed it after. I was pretty happy about my first render because it looked pretty good.
+After I had the right colors and the right light source I started a first render. I saw some tiny mistakes like faces not lining up and got some feedback on some things that could be changed (trees floating, certain things not having a color in the render) I fastly changed it after. I was pretty happy about my first render because it looked pretty good and the lighting was okay.
 
 ![image](https://user-images.githubusercontent.com/91378709/214807099-b105ed78-97dc-41f6-9cd6-fe47f7d12c36.png)
 
