@@ -56,8 +56,6 @@ Bakery model I made for the citymap
 
 ![image](https://user-images.githubusercontent.com/91378709/213315006-b8dc36c1-4f38-408b-8e75-d8bbfa941b8a.png)
 
-I also used the croissant model from here: https://sketchfab.com/3d-models/croissant-51600a9a53284b18a9b1623ca54d9a49
-
 
 ### Police Station
 
